@@ -67,7 +67,7 @@ export default function Hero() {
 
             <div className="mt-8 md:mt-12 flex items-center gap-8">
               <a
-                href="/resume.pdf"
+                href="/Resume updated.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group relative text-white uppercase font-black text-[10px] md:text-sm tracking-[0.3em] italic no-underline"
